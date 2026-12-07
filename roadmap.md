@@ -5,3 +5,4 @@
 3. [x] Connect GitHub (git sync) — done by user in UI (Project settings → Git); agent cannot connect it
 4. [x] Add the scan-results soft unlock: keep the overview visible, collect email and WhatsApp number, save the contact and analysis, then send the requested report via WhatsApp (delivery waits for Meta approval of the template).
 5. [x] Expand Indian-market foundation matches to cover Maybelline, L'Oréal Paris, Swiss Beauty, MARS, MAC, Huda Beauty, and Lakmé with retailer links for Nykaa, Amazon, Myntra, and Flipkart.
+6. [ ] Add a floating Paléa Labs chatbot powered by OpenAI, with session context and secure server-side requests — waiting for the visitor-history preference and API-key route choice.
