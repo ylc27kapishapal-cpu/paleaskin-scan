@@ -10,21 +10,22 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.17"
+    PostgrestVersion: "14.18"
   }
   public: {
     Tables: {
       skin_scan_reports: {
         Row: {
-          analysis: Json
+          analysis: NonNullable<Json>
           created_at: string
           email: string
           id: string
           whatsapp_consent: boolean
           whatsapp_phone: string
         }
+        ComputedFields: never
         Insert: {
-          analysis: Json
+          analysis: NonNullable<Json>
           created_at?: string
           email: string
           id?: string
@@ -32,7 +33,7 @@ export type Database = {
           whatsapp_phone: string
         }
         Update: {
-          analysis?: Json
+          analysis?: NonNullable<Json>
           created_at?: string
           email?: string
           id?: string
@@ -47,6 +48,7 @@ export type Database = {
           email: string
           id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
