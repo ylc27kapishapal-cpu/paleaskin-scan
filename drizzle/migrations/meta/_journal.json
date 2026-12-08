@@ -15,6 +15,13 @@
       "when": 1794748207935,
       "tag": "0001_create_skin_scan_reports",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796728774926,
+      "tag": "0002_validate_waitlist_email_submissions",
+      "breakpoints": true
     }
   ]
 }
